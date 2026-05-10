@@ -1,0 +1,7 @@
+{
+  "server_host": "207.148.93.117",
+  "server_port": 51820,
+  "tunnel_name": "my-japan-vpn",
+  "tunnel_config_path": "config/my-japan-vpn.conf",
+  "wireguard_path": "C:\\Program Files\\WireGuard\\wireguard.exe"
+}
